@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.1.1 — 2026-12-14 · Deployment fix
+
+### Changed
+- **Flat deployment package.** The app is now bundled into `ascend.js` and `ascend.css`, and every file sits at the repository root. This fixes the endless "Loading ASCEND…" screen caused by the folder structure being lost when uploading from iPhone.
+- JavaScript is compiled for Safari 14 and newer, and the CSS includes fallbacks for older iOS versions.
+
+### Added
+- **Startup watchdog (`boot.js`).** If the app hasn't started after about 7 seconds, a diagnostic screen replaces the loading message. It checks each file, lists the load errors, and offers a "Clear cached app files and reload" button. That button never touches your records.
+
+### Remove from your repository
+- The old `css/`, `js/` and `assets/` folders are no longer used. Delete them, or leave them; they're harmless.
+
+No database changes (schema 1).
+
 ## 0.1.0 — 2026-12-12 · Foundation
 
 First release. Database schema version 1. No migration is needed from earlier versions, because none exist.

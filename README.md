@@ -4,7 +4,7 @@
 
 ASCEND is a progressive web app with no build step. It is plain HTML, CSS, and JavaScript ES modules. All records live in your browser's IndexedDB on your device. It has no accounts, no tracking, no API keys, and it makes no network calls with your data.
 
-Version: **0.1.0**. Database schema: **1**.
+Version: **0.1.1**. Database schema: **1**.
 
 ---
 
@@ -19,16 +19,15 @@ GitHub Pages serves your repository publicly. **This repository contains no pers
 
 ## Deploy from iPhone (GitHub Pages)
 
-1. Unzip `ASCEND-v0.1.0.zip` in the Files app. You'll get an `ASCEND` folder.
-2. On github.com (Safari, "Request Desktop Website" helps), create a new repository, for example `ascend`. It must be **Public** to use GitHub Pages on a free plan.
-3. In the repo, tap **Add file → Upload files**, then select **everything inside** the `ASCEND` folder: `index.html`, `manifest.webmanifest`, `service-worker.js`, `README.md`, `CHANGELOG.md`, `VERSION`, `.gitignore`, and the `css`, `js`, `assets` folders. Keep the folder structure. **Commit.**
-   - If Safari won't upload folders, use the free **Working Copy** app, or upload folder by folder. Use "Create new file" with a path like `js/modules/home.js` when needed.
-4. Go to **Settings → Pages → Build and deployment → Source: Deploy from a branch**, then choose **main / (root)** and **Save**.
-5. Wait about a minute, then open `https://<your-username>.github.io/ascend/`.
-6. In Safari, tap **Share → Add to Home Screen**. Open ASCEND from the Home Screen icon.
-7. On first launch, tap **Import my private profile** and pick `ascend-private-profile-wyatt.json` from Files.
+The deployment package is **flat, with no folders**. Every file sits at the top level of the repository.
 
-All paths are relative, so the app works from any repository name.
+1. Unzip `ASCEND-v0.1.1.zip` in the Files app.
+2. In your GitHub repository, tap **Add file → Upload files**, select **all the files** from the unzipped folder, and commit. The required files are: `index.html`, `ascend.js`, `ascend.css`, `boot.js`, `service-worker.js`, `manifest.webmanifest`, `icon.svg`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png` and `apple-touch-icon.png`. The docs are optional.
+3. Go to **Settings → Pages**, set **Deploy from a branch** to **main / (root)**, then wait about a minute.
+4. Open `https://<username>.github.io/<repo>/` in Safari, then tap **Share → Add to Home Screen**.
+5. On first launch, tap **Import my private profile**.
+
+If something is missing, ASCEND shows a **"didn't start"** screen after about 7 seconds instead of loading forever. That screen lists exactly which file is missing.
 
 ## Updating to a new version
 
@@ -74,6 +73,7 @@ See `CHANGELOG.md` for the full list. In short: the Command Center, adaptive ope
 
 ```
 index.html, manifest.webmanifest, service-worker.js
+(source tree — the deploy package bundles it into ascend.js / ascend.css)
 css/       themes.css · base.css · components.css
 js/        app.js (shell) · router.js · db.js (IndexedDB + migrations) · state.js
            calc.js (pure maths) · recommendations.js (pure rules) · metrics.js
