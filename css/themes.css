@@ -1,0 +1,43 @@
+/* ASCEND themes — colour tokens only */
+:root,
+[data-theme="dark"] {
+  --bg: #090D12;
+  --bg-2: #101720;
+  --card: #151E29;
+  --elev: #1C2735;
+  --line: #243244;
+  --text: #F1F5F9;
+  --text-2: #94A3B8;
+  --text-3: #6B7A90;
+  --blue: #7CA7E8;
+  --gold: #C9A45C;
+  --success: #36B37E;
+  --warning: #E5A84B;
+  --error: #D65A5A;
+  --accent: var(--gold);
+  --on-accent: #0B0F14;
+  --shadow: 0 8px 28px rgba(0, 0, 0, .45);
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg: #F4F6F9;
+  --bg-2: #FFFFFF;
+  --card: #FFFFFF;
+  --elev: #EEF2F7;
+  --line: #D9E0EA;
+  --text: #0F172A;
+  --text-2: #475569;
+  --text-3: #64748B;
+  --blue: #2F5FA8;
+  --gold: #8C6A22;
+  --success: #1E8A5C;
+  --warning: #A86B10;
+  --error: #B83A3A;
+  --on-accent: #FFFFFF;
+  --shadow: 0 6px 20px rgba(15, 23, 42, .10);
+  color-scheme: light;
+}
+
+[data-accent="blue"] { --accent: var(--blue); }
+[data-accent="gold"] { --accent: var(--gold); }
