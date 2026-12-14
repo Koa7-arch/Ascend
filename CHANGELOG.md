@@ -1,0 +1,28 @@
+# Changelog
+
+## 0.1.0 — 2026-12-12 · Foundation
+
+First release. Database schema version 1. No migration is needed from earlier versions, because none exist.
+
+### Added
+- **App shell:** a mobile-first dark UI with an optional light theme, five-tab bottom navigation, a quick-capture button with 12 record types, safe-area support, and a user-confirmed update banner.
+- **Onboarding:** import a private profile, restore a backup, or start blank. The public code contains no personal data.
+- **Command Center:** the campaign day and phase, the mode, today's objectives (completable inline), priority tasks, domain grid, upcoming milestones, finance, physique, learning, this week, accomplishments, and journal. The cards can be reordered and hidden. It shows a backup reminder.
+- **Operating modes:** Job, Yard, Off, and Recovery. You can change the mode at any time with a reason, see the mode history, and plan the next 14 days in advance.
+- **Daily objectives:** a deterministic recommendation engine. It considers the mode, sleep, energy, available time, due and repeatedly deferred tasks, goal target dates, and the campaign phase, and gives a reason for each suggestion. Per-mode limits are 3/5/7/3 and can be changed. You can accept, dismiss, edit, defer to tomorrow, cancel, or mark an objective N/A.
+- **Daily review and optional mental check-in.**
+- **Seven domains:** each has goals, baselines (the original is preserved, and corrections and current status keep revision history), and notes. Each domain also has its own section:
+  - *Physique*: measurements and a weight trend chart, plus a nutrition reference with an allergy reminder.
+  - *Mental*: thought-record and decision templates, plus check-in history.
+  - *Discipline*: task stats and commitments.
+  - *Career*: work hours with per-workweek overtime, estimated gross by week, period, and YTD, an equipment database, a troubleshooting journal, and an evidence-based competency tracker.
+  - *Wealth*: accounts with computed balances, transactions (income, expense, refund, transfer, adjustment), reconciliation, budget, a land tracker (reserve-protected, with unknown costs excluded rather than guessed), and liquid-asset milestones.
+  - *Intelligence*: learning sessions and a knowledge vault.
+  - *Relationships*: people with upcoming dates, actions, and a communication reflection.
+- **Goals:** 7 types, with progress computed from real start and target values. Qualitative goals never get a percentage. Goals support milestones, full revision history, and an achievement acknowledgment that shows the starting point before you set a higher objective.
+- **Campaigns:** editable campaigns and phases, phase reviews, active and archived states.
+- **Journal:** 13 categories, Markdown, tags, favourites, debounced search, and Markdown export.
+- **Tasks:** six statuses. Cancelled and N/A tasks are excluded from completion.
+- **Progress:** date ranges, execution rate with its formula explained, mode distribution, sleep, weight, work hours, wealth, learning, relationships, and goals by domain. There is no combined life score.
+- **Data:** versioned JSON backup with a SHA-256 integrity hash, restore preview, merge or replace, an automatic safety snapshot, CSV exports, a persistent-storage request, a usage estimate, and erase-all.
+- **PWA:** manifest, icons, and an offline service worker.
