@@ -4,7 +4,7 @@
 
 ASCEND is a progressive web app with no build step. It is plain HTML, CSS, and JavaScript ES modules. All records live in your browser's IndexedDB on your device. It has no accounts, no tracking, no API keys, and it makes no network calls with your data.
 
-Version: **0.1.1**. Database schema: **1**.
+Version: **0.2.0**. Database schema: **2**.
 
 ---
 
@@ -21,7 +21,7 @@ GitHub Pages serves your repository publicly. **This repository contains no pers
 
 The deployment package is **flat, with no folders**. Every file sits at the top level of the repository.
 
-1. Unzip `ASCEND-v0.1.1.zip` in the Files app.
+1. Unzip `ASCEND-v0.2.0.zip` in the Files app.
 2. In your GitHub repository, tap **Add file → Upload files**, select **all the files** from the unzipped folder, and commit. The required files are: `index.html`, `ascend.js`, `ascend.css`, `boot.js`, `service-worker.js`, `manifest.webmanifest`, `icon.svg`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png` and `apple-touch-icon.png`. The docs are optional.
 3. Go to **Settings → Pages**, set **Deploy from a branch** to **main / (root)**, then wait about a minute.
 4. Open `https://<username>.github.io/<repo>/` in Safari, then tap **Share → Add to Home Screen**.
@@ -54,12 +54,12 @@ See `CHANGELOG.md` for the full list. In short: the Command Center, adaptive ope
 
 ## Known limitations (v0.1.0)
 
-- **Not yet built:** habits, focus timer, workouts and the exercise library, nutrition, sleep, and recovery logs (sleep is captured on Today), progress photos, CDL academy content, paycheck tracker, projections calculator, course and lesson content and spaced repetition, weekly, monthly, and annual review screens, achievements browser, notifications, PIN lock, and gamification. Domain pages say so plainly instead of showing fake screens.
+- **Not yet built:** workouts and the exercise library, nutrition, sleep, and recovery logs (sleep is captured on Today), progress photos, CDL academy content, paycheck tracker, projections calculator, course and lesson content and spaced repetition, weekly, monthly, and annual review screens, achievements browser, notifications, PIN lock, and gamification. Domain pages say so plainly instead of showing fake screens.
 - Goal current values are updated manually. They are not auto-linked to logs yet. The Wealth screen computes land progress live, separately.
 - Earnings are **estimates** of gross pay. They are not paychecks. Pay-period mapping (1st–15th / 16th–end) may differ from your employer's.
 - The payroll **workweek start defaults to Monday**. Confirm it with payroll and change it in Settings.
 - Data is per device and per browser. Nothing syncs.
-- Safari doesn't allow ASCEND to set an app badge or schedule background backups.
+- Safari doesn't allow ASCEND to set an app badge or schedule background backups. The focus timer can't notify you when it ends.
 
 ## Testing performed
 

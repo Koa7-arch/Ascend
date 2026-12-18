@@ -1,5 +1,38 @@
 # Changelog
 
+## 0.2.0 — 2026-12-14 · Daily Operating System: habits, focus, discipline
+
+**Database schema 1 → 2.** This upgrade happens automatically and keeps every record you already have. It adds a `focusSessions` store and indexes on `habitLogs`.
+
+### Added
+- **Habits** (More → Habits, or the Habits section on Today):
+  - *Build* habits you mark done, and *reduce* habits you log as held or slipped.
+  - Daily, or a set number of times per week.
+  - **Mode-aware:** each habit applies only on the operating modes you choose. Recovery days and days a habit isn't scheduled never break a streak.
+  - Tap "–" to mark a habit not applicable for one day. That day is left out of the rate.
+  - Reduce habits only count the days you log. Days you don't log stay unknown and are never treated as a slip.
+  - A 14-day history strip (✓ done · ✕ slipped · – not scheduled or skipped · not logged), the 30-day rate, the current streak, and weekly progress. A "How rates are calculated" panel explains each number.
+  - Archive keeps a habit's history. Deleting a habit asks for confirmation.
+  - Optional starter habits you can add with one tap. Nothing is added automatically.
+- **Focus timer** (More → Focus, Today → Focus, or quick capture):
+  - Presets of 15, 25, 45, 60 or 90 minutes, or a custom length.
+  - Pause, note distractions, and link the session to a task.
+  - The timer keeps correct time when you leave the app or lock your phone, and a reload doesn't lose it.
+  - When you save, you can mark the linked task done or also log the session as learning. ASCEND then suggests a break.
+  - Session history you can edit or delete.
+- **Discipline analytics:**
+  - The Discipline domain page shows this week's habit rate, focus minutes, task completion, active and completed commitments, and repeatedly deferred tasks with a nudge to decide on them.
+  - It also shows **how consistent you are in each operating mode** over the last 30 days, and your optional entertainment time.
+  - The Progress page has a new Discipline section with per-habit rates.
+- **Optional entertainment / screen time** field on Today. You enter it by hand; ASCEND never reads Screen Time.
+- **Dashboard cards** for Today's habits and Focus. For existing users, they're added automatically without changing your card order.
+- **Quick capture** has new buttons for Focus, Habits and Commitment.
+- **CSV exports** for focus sessions and habit logs.
+
+### Changed
+- Checking off an objective that came from a task now completes that task too. Unchecking it reopens the task.
+- Tasks record the time they were completed, which the analytics use.
+
 ## 0.1.1 — 2026-12-14 · Deployment fix
 
 ### Changed
