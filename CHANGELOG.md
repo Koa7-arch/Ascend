@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.2.1 — 2026-12-17 · Editable pay schedule
+
+There are no database changes in this version, so the database is still schema 2.
+
+### Added
+- **Pay schedule** (Settings → Pay schedule, or Career → Upcoming paydays → Edit schedule):
+  - **Twice a month:** you set the day the first period ends, and the payday for each period (day, plus the same or next month).
+  - **Every 2 weeks / every week:** counted from the start date of any real pay period, paid a set number of days after the period ends.
+  - **Monthly:** paid on a set day.
+  - **If payday falls on a weekend:** keep the date, move it to the Friday before, or move it to the Monday after.
+  - Days that don't exist in a month (for example the 31st in February) use the last day of that month.
+- **Upcoming paydays** on the Career page: the next three paydays, each with its period, hours logged so far and estimated gross, and whether the period is still open.
+
+### Changed
+- The "By pay period" table now uses your schedule and shows each period's payday.
+- Overtime is still counted per payroll workweek, never per pay period.
+
 ## 0.2.0 — 2026-12-14 · Daily Operating System: habits, focus, discipline
 
 **Database schema 1 → 2.** This upgrade happens automatically and keeps every record you already have. It adds a `focusSessions` store and indexes on `habitLogs`.
