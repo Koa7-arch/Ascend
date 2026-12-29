@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.2.2 — 2026-12-28 · Pay schedule based on paydays
+
+There are no database changes in this version, so the database is still schema 2.
+
+### Added
+- **New schedule type: "Twice a month — periods end X days before payday."** You set the two payday days and how many days before each payday its period ends. Weekend paydays can move to Monday or to the Friday before.
+  - Checked against real pay history: Oct 9–25 → paid Nov 2, Oct 26–Nov 8 → Nov 16, Nov 9–24 → Dec 1, Nov 25–Dec 8 → Dec 15. All four match with paydays on the 1st and 15th, periods ending 7 days before each payday, and weekend paydays moved to Monday.
+
+### Changed
+- That schedule (paydays on the 1st and 15th, periods ending 7 days before, weekend paydays moved to Monday) is now the default when no schedule has been saved.
+- Bank holidays are still not adjusted. For example, the payday for Dec 9–25 is shown as Jan 1.
+
 ## 0.2.1 — 2026-12-17 · Editable pay schedule
 
 There are no database changes in this version, so the database is still schema 2.

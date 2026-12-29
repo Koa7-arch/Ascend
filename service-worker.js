@@ -1,13 +1,13 @@
 // ASCEND service worker — caches the app shell only. It never touches IndexedDB (your records).
-const VERSION = '0.2.1';
+const VERSION = '0.2.2';
 const CACHE = `ascend-shell-v${VERSION}`;
 const ASSETS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./ascend.js?v=0.2.1",
-  "./ascend.css?v=0.2.1",
-  "./boot.js?v=0.2.1",
+  "./ascend.js?v=0.2.2",
+  "./ascend.css?v=0.2.2",
+  "./boot.js?v=0.2.2",
   "./apple-touch-icon.png",
   "./icon-192.png",
   "./icon-512.png",

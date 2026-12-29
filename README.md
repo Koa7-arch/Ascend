@@ -4,7 +4,7 @@
 
 ASCEND is a progressive web app with no build step. It is plain HTML, CSS, and JavaScript ES modules. All records live in your browser's IndexedDB on your device. It has no accounts, no tracking, no API keys, and it makes no network calls with your data.
 
-Version: **0.2.1**. Database schema: **2**.
+Version: **0.2.2**. Database schema: **2**.
 
 ---
 
@@ -21,7 +21,7 @@ GitHub Pages serves your repository publicly. **This repository contains no pers
 
 The deployment package is **flat, with no folders**. Every file sits at the top level of the repository.
 
-1. Unzip `ASCEND-v0.2.1.zip` in the Files app.
+1. Unzip `ASCEND-v0.2.2.zip` in the Files app.
 2. In your GitHub repository, tap **Add file → Upload files**, select **all the files** from the unzipped folder, and commit. The required files are: `index.html`, `ascend.js`, `ascend.css`, `boot.js`, `service-worker.js`, `manifest.webmanifest`, `icon.svg`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png` and `apple-touch-icon.png`. The docs are optional.
 3. Go to **Settings → Pages**, set **Deploy from a branch** to **main / (root)**, then wait about a minute.
 4. Open `https://<username>.github.io/<repo>/` in Safari, then tap **Share → Add to Home Screen**.
